@@ -178,7 +178,7 @@ Random seeds are fixed (42), so the data split and the noise are identical in ev
 ## Team
 
 | Name | 
-| _Mennat-Allah Nasr |_ 
-| _Mohamed ramy_ | _
-| _Omar wael_ | _
-| _Retaj Adel_ | _
+| _Mennat-Allah Nasr |
+| _Mohamed ramy_ | 
+| _Omar wael_ | 
+| _Retaj Adel_ | 
